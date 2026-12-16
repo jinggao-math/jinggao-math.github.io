@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jing Gao’s publications and conference attendance.">
+  <meta name="referrer" content="no-referrer">
+  <title>Jing Gao | Publications and Conferences</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #ffffff;
+      --ink: #1c2630;
+      --secondary: #4c5661;
+      --link: #234a76;
+      --rule: #d9dce0;
+      --serif: Charter, 'Bitstream Charter', Georgia, serif;
+      --sans: system-ui, -apple-system, 'Segoe UI', sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding-top: 1.5rem; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 1rem/1.55 var(--sans);
+    }
+
+    a { color: var(--link); text-underline-offset: 0.2em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+    h1, h2, h3, h4, p { margin: 0; }
+    h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; }
+    .wrap { width: min(54rem, calc(100% - 4rem)); margin-inline: auto; }
+
+    .skip-link {
+      position: absolute;
+      top: 0.5rem;
+      left: 0.5rem;
+      padding: 0.5rem 0.75rem;
+      background: var(--paper);
+      transform: translateY(-180%);
+    }
+    .skip-link:focus { transform: translateY(0); }
+
+    .masthead {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.55rem 1.5rem;
+      padding: 2.65rem 0 1.25rem;
+      border-bottom: 1px solid var(--rule);
+    }
+    .masthead h1 {
+      font-size: clamp(2.75rem, 6vw, 3.75rem);
+      letter-spacing: -0.045em;
+      line-height: 1.07;
+    }
+    .site-nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 1rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .site-nav a { white-space: nowrap; font-size: 0.9rem; }
+
+    main { padding-top: 1.8rem; }
+    main h2 {
+      font-size: clamp(1.85rem, 4vw, 2.35rem);
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+    }
+    .topic-index ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem 1.4rem;
+      list-style: none;
+      margin: 0.8rem 0 0;
+      padding: 0;
+    }
+    .topic-index a { display: inline-block; padding-block: 0.2rem; font-size: 0.9rem; }
+
+    .topic { margin-top: 2rem; }
+    .topic + .topic { margin-top: 2.55rem; }
+    .topic h3 {
+      margin-bottom: 0.7rem;
+      font-size: clamp(1.35rem, 3vw, 1.62rem);
+      line-height: 1.25;
+    }
+    .conferences { margin-top: 2.75rem; }
+    .conferences h2 { margin-bottom: 1rem; }
+    .publication-list, .conference-list { list-style: none; margin: 0; padding: 0; }
+    .paper, .conference {
+      display: grid;
+      align-items: baseline;
+      gap: 0.3rem 0.85rem;
+      padding: 0.95rem 0;
+      border-top: 1px solid var(--rule);
+    }
+    .paper { grid-template-columns: 3.6rem minmax(0, 1fr); }
+    .conference { grid-template-columns: 11.5rem minmax(0, 1fr); }
+    .paper:last-child, .conference:last-child { border-bottom: 1px solid var(--rule); }
+    .paper time, .conference-date {
+      color: var(--secondary);
+      font-size: 0.88rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .paper h4, .conference h3 { font-size: 1.19rem; line-height: 1.35; }
+    .paper h4 a { text-decoration-thickness: 1px; }
+    .paper h4 a:hover { text-decoration-thickness: 2px; }
+    .authors, .reference { color: var(--secondary); font-size: 0.9rem; }
+    .authors { margin-top: 0.2rem; }
+    .reference { margin-top: 0.08rem; }
+    .preprint { display: inline-block; margin-left: 0.45rem; font-size: 0.84rem; }
+
+    footer { padding-block: 1.3rem 2.3rem; font-size: 0.88rem; }
+
+    @media (max-width: 38rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .masthead { padding-top: 1.9rem; }
+      .paper { grid-template-columns: 2.5rem minmax(0, 1fr); column-gap: 0.45rem; }
+      .conference { grid-template-columns: 1fr; row-gap: 0.12rem; }
+      .paper h4, .conference h3 { font-size: 1.09rem; }
+    }
+
+    @media (max-width: 26rem) {
+      .paper { grid-template-columns: 1fr; row-gap: 0.12rem; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#publications">Skip to publications</a>
+  <header class="wrap masthead">
+    <h1>Jing Gao</h1>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul role="list">
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#conferences">Conferences</a></li>
+        <li><a href="https://scholar.google.com/citations?user=10TVImwAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="publications" class="wrap" tabindex="-1">
+    <h2 id="publications-title">Publications</h2>
+    <nav class="topic-index" aria-label="Publication topics">
+      <ul role="list">
+          <li><a href="#spectral-methods">Spectral methods and approximation</a></li>
+          <li><a href="#oscillatory-integrals">Highly oscillatory integrals</a></li>
+          <li><a href="#equations">Differential and integral equations</a></li>
+      </ul>
+    </nav>
+
+      <section class="topic" id="spectral-methods" aria-labelledby="spectral-methods-title">
+        <h3 id="spectral-methods-title">Spectral methods and approximation</h3>
+        <ul class="publication-list" role="list">
+          <li class="paper">
+            <time datetime="2026">2026</time>
+            <div>
+              <h4><a href="https://doi.org/10.1093/imanum/draf133">Structure-preserving spectral methods on a triangle</a></h4>
+              <p class="authors">J. Gao and A. Iserles</p>
+              <p class="reference"><cite>IMA Journal of Numerical Analysis</cite>, draf133.
+              <a class="preprint" href="https://arxiv.org/abs/2408.01132" aria-label="arXiv preprint for Structure-preserving spectral methods on a triangle">arXiv</a></p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2026">2026</time>
+            <div>
+              <h4><a href="https://doi.org/10.1007/s00211-025-01503-5">A framework for stable spectral methods in <i>d</i>-dimensional unit balls</a></h4>
+              <p class="authors">J. Gao and A. Iserles</p>
+              <p class="reference"><cite>Numerische Mathematik</cite>, 158, 143–164.
+              <a class="preprint" href="https://arxiv.org/abs/2312.13183" aria-label="arXiv preprint for A framework for stable spectral methods in d-dimensional unit balls">arXiv</a></p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2024">2024</time>
+            <div>
+              <h4><a href="https://doi.org/10.3934/jcd.2024013">A recurrence relation for generalised connection coefficients</a></h4>
+              <p class="authors">J. Gao and A. Iserles</p>
+              <p class="reference"><cite>Journal of Computational Dynamics</cite>, 11, 485–493.
+              <a class="preprint" href="https://arxiv.org/abs/2308.08266" aria-label="arXiv preprint for A recurrence relation for generalised connection coefficients">arXiv</a></p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2024">2024</time>
+            <div>
+              <h4><a href="https://doi.org/10.1109/TGRS.2024.3457792">Hyperspectral image denoising via double subspace deep prior</a></h4>
+              <p class="authors">K. Shi, J. Peng, J. Gao, Y. Luo and S. Xu</p>
+              <p class="reference"><cite>IEEE Transactions on Geoscience and Remote Sensing</cite>, 62, 5531015.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="topic" id="oscillatory-integrals" aria-labelledby="oscillatory-integrals-title">
+        <h3 id="oscillatory-integrals-title">Highly oscillatory integrals</h3>
+        <ul class="publication-list" role="list">
+          <li class="paper">
+            <time datetime="2025">2025</time>
+            <div>
+              <h4><a href="https://doi.org/10.1007/s10092-025-00642-3">Computing the oscillatory integrals with stationary line</a></h4>
+              <p class="authors">J. Gao, M. Zhang and Y.-L. Jiang</p>
+              <p class="reference"><cite>Calcolo</cite>, 62, article 17.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2024">2024</time>
+            <div>
+              <h4><a href="https://doi.org/10.1016/j.cam.2023.115599">A bivariate Filon–Clenshaw–Curtis method of the highly oscillatory integrals on a square</a></h4>
+              <p class="authors">J. Gao and G. Chang</p>
+              <p class="reference"><cite>Journal of Computational and Applied Mathematics</cite>, 439, 115599.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2024">2024</time>
+            <div>
+              <h4><a href="https://doi.org/10.1016/j.jcp.2024.112789">Asymptotic computation without derivatives for the multivariate highly oscillatory integral</a></h4>
+              <p class="authors">J. Gao</p>
+              <p class="reference"><cite>Journal of Computational Physics</cite>, 501, 112789.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2023">2023</time>
+            <div>
+              <h4><a href="https://doi.org/10.1090/mcom/3797">On an extended Filon method for highly oscillatory integrals over a simplex</a></h4>
+              <p class="authors">J. Gao and A. Iserles</p>
+              <p class="reference"><cite>Mathematics of Computation</cite>, 92, 867–893.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2023">2023</time>
+            <div>
+              <h4><a href="https://doi.org/10.1016/j.cam.2022.114875">On product integration rules for highly oscillatory integrals on a triangle</a></h4>
+              <p class="authors">J. Gao and Y.-L. Jiang</p>
+              <p class="reference"><cite>Journal of Computational and Applied Mathematics</cite>, 421, 114875.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2021">2021</time>
+            <div>
+              <h4><a href="https://doi.org/10.1016/j.na.2021.112503">Asymptotic expansion of the integral with two oscillations on an infinite interval</a></h4>
+              <p class="authors">J. Gao</p>
+              <p class="reference"><cite>Nonlinear Analysis</cite>, 213, 112503.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2021">2021</time>
+            <div>
+              <h4><a href="https://doi.org/10.4208/jcm.1911-m2019-0044">Quadrature methods for highly oscillatory singular integrals</a></h4>
+              <p class="authors">J. Gao, M. Condon, A. Iserles, B. Gilvey and J. Trevelyan</p>
+              <p class="reference"><cite>Journal of Computational Mathematics</cite>, 39, 227–260.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2018">2018</time>
+            <div>
+              <h4><a href="https://doi.org/10.1007/978-3-319-72456-0_19">An adaptive Filon algorithm for highly oscillatory integrals</a></h4>
+              <p class="authors">J. Gao and A. Iserles</p>
+              <p class="reference"><cite>Contemporary Computational Mathematics</cite>, Springer, 407–424.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2017">2017</time>
+            <div>
+              <h4><a href="https://doi.org/10.1007/s10543-017-0682-9">A generalization of Filon–Clenshaw–Curtis quadrature for highly oscillatory integrals</a></h4>
+              <p class="authors">J. Gao and A. Iserles</p>
+              <p class="reference"><cite>BIT Numerical Mathematics</cite>, 57, 943–961.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2017">2017</time>
+            <div>
+              <h4><a href="https://doi.org/10.1186/s40687-017-0110-4">Error analysis of the extended Filon-type method for highly oscillatory integrals</a></h4>
+              <p class="authors">J. Gao and A. Iserles</p>
+              <p class="reference"><cite>Research in the Mathematical Sciences</cite>, 4, article 21.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="topic" id="equations" aria-labelledby="equations-title">
+        <h3 id="equations-title">Differential and integral equations</h3>
+        <ul class="publication-list" role="list">
+          <li class="paper">
+            <time datetime="2022">2022</time>
+            <div>
+              <h4><a href="https://doi.org/10.1016/j.cam.2021.113820">Numerical analysis of the spectrum for the highly oscillatory integral equation with weak singularity</a></h4>
+              <p class="authors">J. Gao</p>
+              <p class="reference"><cite>Journal of Computational and Applied Mathematics</cite>, 403, 113820.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2019">2019</time>
+            <div>
+              <h4><a href="https://doi.org/10.1016/j.jcp.2019.06.045">Spectral computation of highly oscillatory integral equations in laser theory</a></h4>
+              <p class="authors">J. Gao, M. Condon and A. Iserles</p>
+              <p class="reference"><cite>Journal of Computational Physics</cite>, 395, 351–381.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2016">2016</time>
+            <div>
+              <h4><a href="https://doi.org/10.3934/dcds.2016008">On asymptotic expansion solvers for highly oscillatory semi-explicit DAEs</a></h4>
+              <p class="authors">M. Condon, J. Gao and A. Iserles</p>
+              <p class="reference"><cite>Discrete and Continuous Dynamical Systems</cite>, 36, 4813–4837.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2015">2015</time>
+            <div>
+              <h4><a href="https://doi.org/10.1007/s11425-015-5066-5">Asymptotic solvers for ordinary differential equations with multiple frequencies</a></h4>
+              <p class="authors">M. Condon, A. Deaño, J. Gao and A. Iserles</p>
+              <p class="reference"><cite>Science China Mathematics</cite>, 58, 2279–2300.
+              <a class="preprint" href="https://arxiv.org/abs/1506.06308" aria-label="arXiv preprint for Asymptotic solvers for ordinary differential equations with multiple frequencies">arXiv</a></p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2014">2014</time>
+            <div>
+              <h4><a href="https://doi.org/10.1007/s10092-013-0078-4">Asymptotic solvers for second-order differential equation systems with multiple frequencies</a></h4>
+              <p class="authors">M. Condon, A. Deaño, J. Gao and A. Iserles</p>
+              <p class="reference"><cite>Calcolo</cite>, 51, 109–139.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2011">2011</time>
+            <div>
+              <h4><a href="https://doi.org/10.1016/j.enganabound.2010.10.005">Multiwavelet compression for the boundary integral equation on an open wedge</a></h4>
+              <p class="authors">J. Gao and Y.-L. Jiang</p>
+              <p class="reference"><cite>Engineering Analysis with Boundary Elements</cite>, 35, 298–302.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2008">2008</time>
+            <div>
+              <h4><a href="https://doi.org/10.1016/j.cam.2007.04.010">Trigonometric Hermite wavelet approximation for the integral equations of second kind with weakly singular kernel</a></h4>
+              <p class="authors">J. Gao and Y.-L. Jiang</p>
+              <p class="reference"><cite>Journal of Computational and Applied Mathematics</cite>, 215, 242–259.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2007">2007</time>
+            <div>
+              <h4><a href="https://doi.org/10.1017/S0004972700039721">A periodic wavelet method for the second kind of the logarithmic integral equation</a></h4>
+              <p class="authors">J. Gao and Y.-L. Jiang</p>
+              <p class="reference"><cite>Bulletin of the Australian Mathematical Society</cite>, 76, 321–336.</p>
+            </div>
+          </li>
+          <li class="paper">
+            <time datetime="2007">2007</time>
+            <div>
+              <h4><a href="https://doi.org/10.1016/j.amc.2006.11.102">An adaptive wavelet method for nonlinear differential-algebraic equations</a></h4>
+              <p class="authors">J. Gao and Y.-L. Jiang</p>
+              <p class="reference"><cite>Applied Mathematics and Computation</cite>, 189, 208–220.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+
+    <section id="conferences" class="conferences" aria-labelledby="conferences-title">
+      <h2 id="conferences-title">Conferences and Workshops</h2>
+      <ul class="conference-list" role="list">
+        <li class="conference">
+          <p class="conference-date">8–12 February 2027</p>
+          <div>
+            <h3>High-Dimensional Approximation (HDA) Conference 2027</h3>
+            <p class="reference">University of Sydney, Sydney, Australia · Planned attendance</p>
+          </div>
+        </li>
+        <li class="conference">
+          <p class="conference-date">8–11 December 2026</p>
+          <div>
+            <h3>Computational Techniques and Applications Conference (CTAC 2026)</h3>
+            <p class="reference">University of Sydney, Sydney, Australia</p>
+          </div>
+        </li>
+        <li class="conference">
+          <p class="conference-date">1–4 December 2026</p>
+          <div>
+            <h3>70th Annual Meeting of the Australian Mathematical Society</h3>
+            <p class="reference">University of Western Australia, Perth, Australia</p>
+          </div>
+        </li>
+        <li class="conference">
+          <p class="conference-date">9–20 November 2026</p>
+          <div>
+            <h3>Modern Challenges in Numerical Approximation of PDEs</h3>
+            <p class="reference">MATRIX, Creswick, Australia</p>
+          </div>
+        </li>
+        <li class="conference">
+          <p class="conference-date">23–29 August 2026</p>
+          <div>
+            <h3>Workshop on the Construction, Theory and Applications of Efficient Algorithms for Highly Oscillatory Systems</h3>
+            <p class="reference">Tianyuan Mathematics International Exchange Center, Kunming, China</p>
+          </div>
+        </li>
+        <li class="conference">
+          <p class="conference-date">20–21 December 2025</p>
+          <div>
+            <h3>Symposium on Numerical Methods for Differential Equations and Their Applications</h3>
+            <p class="reference">Xiangtan, China</p>
+          </div>
+        </li>
+        <li class="conference">
+          <p class="conference-date">23–26 October 2025</p>
+          <div>
+            <h3>23rd Annual Meeting of the China Society for Industrial and Applied Mathematics (CSIAM 2025)</h3>
+            <p class="reference">Changsha, China</p>
+          </div>
+        </li>
+        <li class="conference">
+          <p class="conference-date">24–27 October 2024</p>
+          <div>
+            <h3>22nd Annual Meeting of the China Society for Industrial and Applied Mathematics (CSIAM 2024)</h3>
+            <p class="reference">Nanjing, China</p>
+          </div>
+        </li>
+        <li class="conference">
+          <p class="conference-date">15–19 July 2024</p>
+          <div>
+            <h3>International Conference on Scientific Computation and Differential Equations (SciCADE 2024)</h3>
+            <p class="reference">National University of Singapore, Singapore</p>
+          </div>
+        </li>
+        <li class="conference">
+          <p class="conference-date">21–26 April 2024</p>
+          <div>
+            <h3>Modern Methods for Differential Equations of Quantum Mechanics</h3>
+            <p class="reference">Banff International Research Station, Banff, Canada</p>
+          </div>
+        </li>
+        <li class="conference">
+          <p class="conference-date">2024</p>
+          <div>
+            <h3>17th National Conference on Numerical Methods for Differential Equations</h3>
+            <p class="reference">Pu’er, China</p>
+          </div>
+        </li>
+        <li class="conference">
+          <p class="conference-date">4–8 September 2023</p>
+          <div>
+            <h3>Workshop on Structure-preserving Algorithms with Applications</h3>
+            <p class="reference">Morningside Center of Mathematics, Beijing, China</p>
+          </div>
+        </li>
+        <li class="conference">
+          <p class="conference-date">9–13 September 2019</p>
+          <div>
+            <h3>International Conference on Geometric Numerical Integration of Differential Equations</h3>
+            <p class="reference">Chinese Academy of Sciences, Beijing, China</p>
+          </div>
+        </li>
+        <li class="conference">
+          <p class="conference-date">19–23 February 2018</p>
+          <div>
+            <h3>Auckland Numerical ODEs Conference (ANODE 2018)</h3>
+            <p class="reference">University of Auckland, Auckland, New Zealand</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
